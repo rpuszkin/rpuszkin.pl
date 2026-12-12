@@ -1,0 +1,51 @@
+html {
+  box-sizing: border-box;
+}
+
+* {
+  box-sizing: inherit;
+}
+body {
+  padding: 0;
+  padding-bottom: 60px;
+  margin: 0;
+  font-family: Roboto;
+  font-size: 18px;
+  background: #e5e5e5;
+  color: #404040;
+  font-weight: 400;
+}
+.weight-thin {
+  font-weight: 100;
+}
+.weight-regular {
+  font-weight: 400;
+}
+.weight-medium {
+  font-weight: 500;
+}
+.weight-bold {
+  font-weight: 700;
+}
+.important-strong {
+  font-weight: 900;
+}
+.decoration-underline {
+  text-decoration: underline;
+}
+.style-italic {
+  font-style: italic;
+}
+.container {
+  width: 100%;
+}
+.invisible {
+  opacity: 0;
+  pointer-events: none;
+}
+.display-none {
+  display: none;
+}
+a.contact-icon {
+  text-decoration: none;
+}

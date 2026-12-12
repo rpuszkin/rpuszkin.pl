@@ -1,0 +1,191 @@
+.menu-nav {
+  height: 50px;
+  transition-duration: 0.4s;
+  width: 100%;
+  position: fixed;
+  overflow: hidden;
+  z-index: 999;
+  top: 0;
+  left: 0;
+  background-color: rgba(64, 64, 64, 0.75);
+  -webkit-box-shadow: 8px 8px 24px 0px rgba(0, 0, 0, 0.7);
+  -moz-box-shadow: 8px 8px 24px 0px rgba(0, 0, 0, 1);
+  box-shadow: 8px 8px 24px 0px rgba(0, 0, 0, 1);
+}
+body:has(#mobileMenu-checkbox:checked) .menu-nav {
+  height: 550px;
+}
+.menu-nav::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  z-index: -1;
+}
+.header {
+  transition: opacity 700ms;
+  width: 100%;
+  height: calc(100vw * 1.34375);
+  background-image: url("/media/header-xl.webp");
+  /* Height of headers photo must be divided (podzielić) by width of headers photo. Solution of this divided should be mindfully (pomnożyć) by 100vw. Solution is a height of header:*/
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+#mobileMenu-checkbox,
+#supportme-checkbox {
+  display: none;
+}
+.menu-link {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+  text-decoration: none;
+  color: lightgrey;
+  display: flex;
+  gap: 10px;
+  height: 50px;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+.skip-animation-btn {
+  height: 44px;
+  width: 100px;
+  display: flex;
+  font-size: 30px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 22px;
+  position: fixed;
+  left: 50%;
+  translate: -50% 0;
+  top: 60px;
+  z-index: 9999;
+  background-color: rgba(255, 255, 255, 0.86);
+  cursor: pointer;
+  transition: all 0.4s ease-in-out;
+}
+.loader {
+  width: 80px;
+  left: 50vw;
+  top: 50vh;
+  translate: -50% -50%;
+  position: fixed;
+  user-select: none;
+  pointer-events: none;
+  transition-duration: 0.35s;
+}
+.menu-ul {
+  display: flex;
+  flex-direction: column;
+  row-gap: normal;
+}
+.menu-li {
+  height: fit-content;
+}
+
+.mobileMenu-li {
+  position: relative;
+  height: 50px;
+}
+
+.supportme-arrow {
+  width: 15px;
+  transition: transform 0.18s ease-in-out;
+}
+body:has(#supportme-checkbox:checked) .supportme-arrow {
+  transform: rotate(180deg);
+}
+.supportme-li {
+  position: relative;
+}
+.supportme-menu {
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  overflow: hidden;
+  z-index: 1000;
+  position: absolute;
+  top: calc(100% + 2px);
+  left: 50vw;
+  translate: -50% 0;
+  height: 0;
+  padding: 0 5px;
+  background-color: rgba(64, 64, 64, 0.75);
+  -webkit-box-shadow: 8px -8px 24px 0px rgba(0, 0, 0, 1);
+  -moz-box-shadow: 8px -8px 24px 0px rgba(0, 0, 0, 1);
+  box-shadow: 8px -8px 24px 0px rgba(0, 0, 0, 1);
+  border-radius: 5px;
+  transition: height 0.18s ease-in-out;
+}
+
+body:has(#supportme-checkbox:checked) .supportme-menu {
+  height: 100px;
+}
+.supportme-menu .color-foundation {
+  color: #00539f;
+  text-shadow:
+    -1px -1px 0 rgba(211, 211, 211, 0.5),
+    1px -1px 0 rgba(211, 211, 211, 0.5),
+    -1px 1px 0 rgba(211, 211, 211, 0.5),
+    1px 1px 0 rgba(211, 211, 211, 0.5);
+}
+.mobileMenu-button {
+  scale: 1.25;
+  transition: opacity 0.18s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  text-decoration: none;
+
+  position: absolute;
+  right: 0;
+  color: lightgrey;
+  height: 50px;
+}
+.mobileMenu-closeButton {
+  opacity: 0;
+}
+body:has(#mobileMenu-checkbox:checked) .mobileMenu-closeButton {
+  opacity: 1;
+}
+body:has(#mobileMenu-checkbox:checked) .mobileMenu-openButton {
+  opacity: 0;
+}
+@media screen and (max-width: 1479px) and (max-height: 550px) {
+  .menu-link {
+    height: calc((100vh - 50px) / 10);
+    padding: 1vw 0;
+  }
+  body:has(#mobileMenu-checkbox:checked) .supportme-menu .menu-link {
+    height: 50px;
+    padding: 0;
+  }
+}
+@media screen and (min-width: 1480px) {
+  .menu-nav {
+    overflow: visible;
+    height: 50px !important;
+  }
+  .menu-link {
+    width: auto;
+  }
+  .menu-link:hover,
+  .menu-link:focus-visible {
+    text-shadow: 0 0 8px currentColor;
+    border-bottom: 3px solid currentColor;
+  }
+  .menu-ul {
+    flex-direction: row;
+    gap: 36px;
+    margin: 0 24px;
+  }
+  .mobileMenu-button {
+    display: none;
+  }
+  .supportme-menu {
+    left: 0;
+    translate: -10px 0;
+  }
+}

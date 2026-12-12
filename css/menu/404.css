@@ -1,0 +1,17 @@
+.error404-title {
+  color: red;
+}
+.error404-img {
+  opacity: 0.7;
+  width: 200px;
+  border-radius: 15px;
+  margin: 15px 0;
+}
+.error404-text {
+  display: flex;
+  justify-content: center;
+  margin: 15px 0;
+  margin-right: 20%;
+  font-family: "Roboto Serif";
+  flex-wrap: wrap;
+}
