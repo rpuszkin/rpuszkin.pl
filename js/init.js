@@ -1,6 +1,12 @@
 function initApp() {
   window.sectionConfig = {
-    home: { title: "", serif: true, modifyUrl: false },
+    home: {
+      title: "",
+      serif: true,
+      modifyUrl: false,
+      description:
+        "Robert Puszkin – poznaj historię mojego wypadku, pasję tworzenia stron internetowych i walkę o sprawność. Dowiedz się, jak możesz wesprzeć mnie, przekazując 1,5% podatku.",
+    },
     news: { title: " | nowości/wydarzenia", serif: true, modifyUrl: true },
     supportme: { title: " | wesprzyj mnie", serif: false, modifyUrl: true },
     supportme_foundation: {
@@ -18,7 +24,13 @@ function initApp() {
     myhistory: { title: " | moja historia", serif: true, modifyUrl: true },
     myprogress: { title: " | moje postępy", serif: true, modifyUrl: true },
     reallife: { title: " | z życia wzięte", serif: true, modifyUrl: true },
-    myprojects: { title: " | WWW", serif: true, modifyUrl: true },
+    myprojects: {
+      title: " | WWW",
+      serif: true,
+      modifyUrl: true,
+      description:
+        "Projekty internetowe Roberta Puszkina – poznaj moje realizacje, pasję do JavaScriptu i front-endu. Dowiedz się również, jak jedna sekunda zmieniła moje życie.",
+    },
     irecommend: { title: " | mogę polecić", serif: true, modifyUrl: true },
     contact: { title: " | kontakt", serif: true, modifyUrl: true },
     404: {

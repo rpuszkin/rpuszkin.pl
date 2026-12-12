@@ -8,7 +8,7 @@ if (
   window.location.hostname !== "localhost"
 ) {
   gtag("js", new Date());
-  gtag("config", "G-9NTHTCJ0M5", {
+  gtag("config", "G-FQ9FZV8184", {
     send_page_view: false,
   });
 }

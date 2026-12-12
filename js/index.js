@@ -13,6 +13,16 @@ function showHideSupportmeMenu() {
     supportmeCheckbox.checked = !supportmeCheckbox.checked;
   }
 }
+function showHideMobileMenu() {
+  const mobileMenuCheckbox = document.getElementById("mobileMenu-checkbox");
+  const supportmeCheckbox = document.getElementById("supportme-checkbox");
+  if (supportmeCheckbox && supportmeCheckbox.checked) {
+    supportmeCheckbox.checked = false;
+  }
+  if (mobileMenuCheckbox) {
+    mobileMenuCheckbox.checked = !mobileMenuCheckbox.checked;
+  }
+}
 window.addEventListener("load", function () {
   setTimeout(() => {
     reloadRoboto();

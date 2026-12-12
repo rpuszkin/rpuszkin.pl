@@ -6,6 +6,7 @@ function loadContent(contentMenu, contentSub, contentPop) {
   if (window.appState.menuOk)
     window.appState.file = `/menu/${window.appState.menuOk}.html`;
   else {
+    //krytyk1
     alert(
       `loadContent(): menuOk nie jest ustawione. Nie można załadować pliku.
           Zgłoś mi to, proszę! Naciśnij OK by przejść na stronę główną. Jeśli problem będzie się powtarzał, zgłoś mi to, proszę!
@@ -23,12 +24,11 @@ function loadContent(contentMenu, contentSub, contentPop) {
       .then((response) => {
         if (!response.ok) {
           if (response.status !== 404) {
+            //krytyk2
             alert(
               `loadFile(): Wystąpił błąd o numerze ${response.status}. Nie można załadować pliku. Zgłoś mi to, proszę!`,
             );
-            throw new Error(
-              `loadFile(): błąd  ${response.status}. Nie można załadować pliku.`,
-            );
+            goTo("home");
           }
         }
 
@@ -42,9 +42,11 @@ function loadContent(contentMenu, contentSub, contentPop) {
       })
       .catch((error) => {
         if (error) {
+          //krytyk3
           alert(`loadFile(): Błąd podczas ładowania pliku | ${error}.
               Zgłoś mi to, proszę! Naciśnij OK by przejść na stronę główną. Jeśli problem będzie się powtarzał, zgłoś mi to, proszę!`);
           goTo("home");
+          return Promise.reject(error);
         }
       });
   }
@@ -57,12 +59,13 @@ function loadContent(contentMenu, contentSub, contentPop) {
   );
 }
 function goTo(menuGo, subGo, popGo) {
-  function showHideSupportmeMore() {
+  function showHideSupportmeMenu() {
     const supportmeCheckbox = document.getElementById("supportme-checkbox");
     if (supportmeCheckbox) {
       supportmeCheckbox.checked = !supportmeCheckbox.checked;
     }
   }
+
   function decideUrlState() {
     if (popGo === "pop") return "pop";
     if (
@@ -95,8 +98,11 @@ function goTo(menuGo, subGo, popGo) {
     document.body.style.overflowY = "scroll";
 
   const supportmeCheckbox = document.getElementById("supportme-checkbox");
+  const mobileMenuCheckbox = document.getElementById("mobileMenu-checkbox");
   if (supportmeCheckbox && supportmeCheckbox.checked)
     supportmeCheckbox.checked = false;
+  if (mobileMenuCheckbox && mobileMenuCheckbox.checked)
+    mobileMenuCheckbox.checked = false;
   const fadeElements = document.querySelectorAll(".main, .header");
   function waitForTransitions(elements, { timeout = 700 } = {}) {
     return new Promise((resolve) => {
@@ -197,7 +203,7 @@ function goTo(menuGo, subGo, popGo) {
     });
   }
   if (menuGo === "404" && subGo === "404" && popGo === "pop")
-    loadSmoothly("404", "404", popGo);
+    loadSmoothly("404", "404", "pop").then(ga_script);
   else
     return fetch(window.appState.file, { method: "HEAD" }).then((response) => {
       if (response.status === 404) {
