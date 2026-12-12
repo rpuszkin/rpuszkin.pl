@@ -6,24 +6,28 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>rpuszkin.pl</title>
-    <script src="/init.js" defer></script>
-    <script src="/URL.js" defer></script>
-    <script src="/document.js" defer></script>
-    <script src="/scroll.js" defer></script>
-    <script src="/ga.js" defer></script>
-    <script src="/popstate.js" defer></script>
-    <script src="/load.js" defer></script>
-    <script src="/index.js" defer></script>
+    <script src="js/init.js" defer></script>
+    <script src="js/URL.js" defer></script>
+    <script src="js/document.js" defer></script>
+    <script src="js/scroll.js" defer></script>
+    <script src="js/ga.js" defer></script>
+    <script src="js/popstate.js" defer></script>
+    <script src="js/load.js" defer></script>
+    <script src="js/index.js" defer></script>
     <script
       async
       src="https://www.googletagmanager.com/gtag/js?id=G-9NTHTCJ0M5"
     ></script>
-    <link rel="stylesheet" href="/reset.css" />
+    <link rel="stylesheet" href="/css/reset.css" />
     <script
       src="https://kit.fontawesome.com/939d05597b.js"
       crossorigin="anonymous"
     ></script>
-    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/default.css" />
+    <link rel="stylesheet" href="/css/navHeader.css" />
+    <link rel="stylesheet" href="/css/menu/404.css" />
+    <link rel="stylesheet" href="/css/footer.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -35,6 +39,29 @@
     <nav class="menu-nav">
       <div class="container">
         <ul class="menu-ul">
+          <li class="mobileMenu-li">
+            <a
+              href="#"
+              class="mobileMenu-openButton click-prevent mobileMenu-button"
+              id="global-mobileMenu-openButton"
+              onclick="showHideMobileMenu()"
+            >
+              <i class="fa-solid fa-bars"></i>
+            </a>
+            <a
+              href="#"
+              class="mobileMenu-closeButton click-prevent mobileMenu-button"
+              id="global-mobileMenu-closeButton"
+              onclick="showHideMobileMenu()"
+            >
+              <i class="fa-solid fa-times"></i>
+            </a>
+            <input
+              type="checkbox"
+              id="mobileMenu-checkbox"
+              class="display-none"
+            />
+          </li>
           <li>
             <a
               href="/news"
@@ -49,7 +76,7 @@
             <input
               type="checkbox"
               id="supportme-checkbox"
-              class="supportme-checkbox"
+              class="display-none"
             />
             <div class="supportme-menu">
               <a
@@ -185,36 +212,51 @@
     <footer class="footer">
       <div class="container">
         <ul class="footer-ul">
-          <li class="technology-li technology_html5">
-            <img src="/media/tech-icons/html5.png" aria-hidden="true" />
-            <span class="technology-name">HTML5</span>
+          <li class="technologies-li">
+            <ul class="technologies-ul">
+              <li class="technology-li technology_html5">
+                <img src="/media/tech-icons/html5.png" alt="HTML5" />
+                <span class="technology-name" aria-hidden="true">HTML5</span>
+              </li>
+              <li class="technology-li technology_css">
+                <img src="/media/tech-icons/css.png" alt="CSS" />
+                <span class="technology-name" aria-hidden="true">CSS</span>
+              </li>
+              <li class="technology_js technology-li">
+                <img src="/media/tech-icons/js.png" alt="JavaScript" />
+                <span class="technology-name" aria-hidden="true"
+                  >JavaScript</span
+                >
+              </li>
+              <li class="technology_github technology-li">
+                <img src="/media/tech-icons/github.png" alt="GitHub" />
+                <span class="technology-name" aria-hidden="true">GitHub</span>
+              </li>
+            </ul>
           </li>
-          <li class="technology-li technology_css3">
-            <img src="media/tech-icons/css3.png" aria-hidden="true" />
-            <span class="technology-name">CSS3</span>
-          </li>
-          <li class="technology_js technology-li">
-            <img src="media/tech-icons/js.png" aria-hidden="true" />
-            <span class="technology-name">JavaScript</span>
-          </li>
-          <li class="technology_github technology-li">
-            <img src="media/tech-icons/github.png" aria-hidden="true" />
-            <span class="technology-name">GitHub</span>
-          </li>
-          <li class="credits">
-            ©&nbsp;2025&nbsp;<span translate="no">Puszkin&nbsp;Robert</span>
-            <div class="contact">
-              <a href="http://www.facebook.com/rpuszkin/" class="contact-icon"
-                ><i class="fa-brands fa-facebook contact-icon"></i
+          <li class="copyrightsAndContactbar">
+            <div class="copyrights">
+              &nbsp;©&nbsp;2025/2026&nbsp;Puszkin&nbsp;Robert
+            </div>
+            <div class="contactbar">
+              <a
+                href="https://www.facebook.com/rpuszkin/"
+                class="contact-icon"
+                aria-label="odwiedź mój Facebook"
+                ><i class="fa-brands fa-facebook"></i
               ></a>
               <a
                 href="mailto:rpuszkin@gmail.com"
+                aria-label="wyślij mi e-mail"
                 class="contact-icon"
                 id="global-mail"
-                ><i class="fa-regular fa-envelope contact-icon"></i
+                ><i class="fa-regular fa-envelope"></i
               ></a>
-              <a href="http://www.linkedin.com/in/robert-puszkin-927b2028b/"
-                ><i class="fa-brands fa-linkedin contact-icon"></i
+              <a
+                href="https://www.linkedin.com/in/robert-puszkin-927b2028b/"
+                class="contact-icon"
+                aria-label="odwiedź mój LinkedIn"
+                ><i class="fa-brands fa-linkedin"></i
               ></a>
             </div>
           </li>
