@@ -64,10 +64,7 @@
 .main {
   transition: opacity 1s;
 }
-.content {
-  min-height: 200vh;
-  padding: 50px 50px;
-}
+
 .krs-content {
   padding-left: 30px;
   border-left: 20px solid #ee7202;
@@ -78,23 +75,6 @@
   border-left: 20px solid #00539f;
   min-height: 100vh;
 }
-.title-h1,
-.error404-title {
-  font-size: 36px;
-  font-weight: 700;
-  color: #404040;
-  margin-bottom: 70px;
-  margin-top: 10px;
-}
-
-.myhistory-h2,
-.myprojects-h2,
-.supportme-h2 {
-  text-align: center;
-  font-size: 28px;
-  font-weight: 900;
-  margin: 50px 0;
-}
 
 .myhistory-h2_solo {
   text-align: center;
@@ -102,14 +82,7 @@
   font-size: 22px;
   margin: 15px 0;
 }
-.myprojects-h2Small,
-.myhistory-h2Small,
-.myhistory-h3_solo {
-  text-align: center;
-  font-weight: 700;
-  font-size: 21px;
-  margin: 20px 0;
-}
+
 .myhistory-h3_group {
   text-align: center;
   font-weight: 700;
@@ -140,33 +113,6 @@
 }
 .supportme-information {
   margin-top: 20px;
-}
-.color-krs {
-  color: #ee7202;
-}
-.color-foundation {
-  color: #00539f;
-}
-.hugeArticle {
-  text-align: center;
-}
-.paragraph {
-  margin: 15px 0;
-  font-family: "Roboto Serif";
-  text-align: left;
-
-  font-size: clamp(15.5px, 0.91vw, 18px);
-}
-
-.article-photo {
-  width: 45vw;
-  border-radius: 3vw;
-}
-.photo-description {
-  font-size: clamp(12px, 1vw, 18px);
-  font-style: italic;
-  font-weight: bold;
-  margin-bottom: 10px;
 }
 
 .myprojectsFacts-list {
