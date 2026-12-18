@@ -175,7 +175,7 @@ body:has(#mobileMenu-checkbox:checked) .mobileMenu-openButton {
   .menu-link:hover,
   .menu-link:focus-visible {
     text-shadow: 0 0 8px currentColor;
-    scale: 1.05;
+    scale: 1.09;
   }
   .menu-ul {
     flex-direction: row;
