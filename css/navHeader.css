@@ -38,6 +38,7 @@ body:has(#mobileMenu-checkbox:checked) .menu-nav {
   display: none;
 }
 .menu-link {
+  transition: all 0.18s ease-in-out;
   border-top: 1px solid rgba(255, 255, 255, 0.15);
   border-bottom: 1px solid rgba(0, 0, 0, 0.3);
   text-decoration: none;
@@ -174,7 +175,7 @@ body:has(#mobileMenu-checkbox:checked) .mobileMenu-openButton {
   .menu-link:hover,
   .menu-link:focus-visible {
     text-shadow: 0 0 8px currentColor;
-    border-bottom: 3px solid currentColor;
+    scale: 1.05;
   }
   .menu-ul {
     flex-direction: row;
