@@ -29,7 +29,11 @@
   font-size: clamp(15.5px, 0.91vw, 18px);
 }
 .hugeArticle {
-  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 15px;
 }
 .article-photo {
   width: 66vw;
