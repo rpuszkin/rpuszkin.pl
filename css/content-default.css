@@ -25,7 +25,7 @@
   font-family: "Roboto Serif";
   text-align: left;
 
-  font-size: clamp(15.5px, 0.91vw, 18px);
+  font-size: clamp(16px, 1vw, 18px);
 }
 .hugeArticle {
   display: flex;
