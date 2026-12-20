@@ -10,8 +10,3 @@
   width: 200px;
   border-radius: 15px;
 }
-.error404-text {
-  margin-right: 20%;
-  font-family: "Roboto Serif";
-  font-size: clamp(16px, 1vw, 18px);
-}
