@@ -23,8 +23,6 @@
 }
 .paragraph {
   font-family: "Roboto Serif";
-  text-align: left;
-
   font-size: clamp(16px, 1vw, 18px);
 }
 .hugeArticle {
