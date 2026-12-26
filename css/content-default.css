@@ -1,6 +1,9 @@
+.main {
+  transition: opacity 1s;
+}
 .content {
   min-height: 200vh;
-  padding: 50px;
+  padding: 50px 5vw;
 }
 .title-h1 {
   font-size: clamp(30px, 2.35vw, 42px);
@@ -22,8 +25,14 @@
   margin: 5px 0;
 }
 .paragraph {
+  text-align: justify;
   font-family: "Roboto Serif";
   font-size: clamp(16px, 1vw, 18px);
+}
+@media screen and(min-width: 700px) {
+  .paragraph {
+    text-align: center;
+  }
 }
 .hugeArticle {
   display: flex;
@@ -38,7 +47,8 @@
   border-radius: 3vw;
 }
 .photo-description {
-  font-size: clamp(12px, 1vw, 18px);
+  text-align: center;
+  font-size: clamp(14.7px, 1.5vw, 15px);
   font-style: italic;
   font-weight: bold;
 }
