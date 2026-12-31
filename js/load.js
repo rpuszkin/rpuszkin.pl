@@ -209,12 +209,10 @@ function goTo(menuGo, subGo, popGo) {
       if (response.status === 404) {
         {
           decideUrlState();
-          console.log("Ładowanie cieżką 404 + GA");
 
           return goTo("404", "404", popGo);
         }
       } else if (response.status === 200) {
-        console.log("Ładowanie cieżką normalną + GA");
 
         if (window.scrollY === 0 && popGo !== "pop")
           return loadContent(
