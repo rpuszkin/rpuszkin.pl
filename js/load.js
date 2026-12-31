@@ -55,7 +55,7 @@ function loadContent(contentMenu, contentSub, contentPop) {
   if (contentPop === "pop") return loadFile(window.appState.file);
   else if (contentPop === "noscroll") return loadFile(window.appState.file);
   return loadFile(window.appState.file).then(() =>
-    scrollIt(window.appState.subOk, 7500),
+    scrollIt(window.appState.subOk, 260),
   );
 }
 function goTo(menuGo, subGo, popGo) {
