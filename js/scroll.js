@@ -1,4 +1,11 @@
-function scrollIt(targetId, duration) {
+function scrollIt(targetId, speed) {
+  let destination;
+  let duration;
+  const targetElement = document.getElementById(targetId);
+  if (targetElement) {
+    destination = targetElement.offsetTop;
+  }
+  duration = (destination / speed) * 1000;
   const loader = document.getElementById("loader");
   const skipAnimationBtn = document.getElementById("skip-animation-btn");
   const hideScrollbar = () => {
@@ -8,7 +15,7 @@ function scrollIt(targetId, duration) {
   const showScrollLoader = () => {
     window.appState.scroll.isScrolling = true;
     loader.classList.remove("invisible");
-    if (duration > 2000) skipAnimationBtn.classList.remove("invisible");
+    if (duration > 4000) skipAnimationBtn.classList.remove("invisible");
     hideScrollbar();
   };
   const hideScrollLoader = () => {
