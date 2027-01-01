@@ -1,0 +1,9 @@
+.myprojectsFacts-list {
+  list-style-type: disc;
+  padding-left: 20px;
+  text-align: left;
+  font-family: "Roboto Serif";
+}
+.myprojectsFacts-list_date {
+  margin-right: 3px;
+}
