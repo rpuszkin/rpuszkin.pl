@@ -20,6 +20,12 @@ function showHideMobileMenu() {
     supportmeCheckbox.checked = false;
   }
   if (mobileMenuCheckbox) {
+    if (
+      !mobileMenuCheckbox.checked &&
+      window.window.appState.scroll.isScrolling
+    )
+      skipScrolling();
+
     mobileMenuCheckbox.checked = !mobileMenuCheckbox.checked;
   }
 }
