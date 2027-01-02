@@ -90,7 +90,7 @@ function skipScrolling() {
     window.appState.scroll.stopScrollNow = false;
     window.appState.scroll.skipScrolling = false;
   }, 400);
-  scrollIt(window.appState.subOk, 1150).then(() => {
+  scrollIt(window.appState.subOk, 1000).then(() => {
     window.appState.scroll.skipScrolling = false;
   });
 }
